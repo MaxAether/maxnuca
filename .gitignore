@@ -1,0 +1,13 @@
+.*
+!.nojekyll
+!.gitignore
+*.pck
+*.zip
+*.exe
+*.tgz
+*.x86_64
+*.gd
+*.godot
+*.env
+*.log
+node_modules/

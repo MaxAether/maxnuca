@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maxnuca · A Última Ficha — MaxAether</title>
+  <meta name="description" content="Sinuca de bar com poderes em cadeia. Veja as tacadas, o desenvolvimento e o playtest de Maxnuca, jogo independente de MaxAether.">
+  <meta name="theme-color" content="#171218">
+  <meta property="og:title" content="Maxnuca · A Última Ficha">
+  <meta property="og:description" content="A 7 congela. A 3 derrete. A 8 solta raios. Sinuca de bar por MaxAether.">
+  <meta property="og:image" content="https://maxaether.github.io/maxnuca/assets/capa.png">
+  <meta property="og:url" content="https://maxaether.github.io/maxnuca/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icon.svg">
+  <link rel="stylesheet" href="mesa.css">
+  <script defer src="lances.js"></script>
+</head>
+<body>
+  <a class="skip" href="#lances">Pular para os lances</a>
+  <header><nav class="wrap" aria-label="Principal">
+    <a href="https://github.com/MaxAether" class="marca"><img src="assets/icon.svg" width="35" height="35" alt="">MaxAether</a>
+    <a href="#lances" class="desktop">Lances</a><a href="#roadmap">Roadmap</a><a href="#jogar">Playtest</a>
+    <a href="https://github.com/MaxAether/maxnuca" class="github" aria-label="Projeto no GitHub"><svg width="24" height="24" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.39v-1.5c-2.23.49-2.7-1.07-2.7-1.07-.36-.93-.89-1.17-.89-1.17-.72-.5.06-.49.06-.49.8.06 1.22.83 1.22.83.71 1.22 1.87.87 2.33.67.08-.52.28-.87.51-1.07C4.77 11.2 2.9 10.5 2.9 7.44c0-.87.31-1.6.82-2.16-.09-.2-.36-1.01.07-2.12 0 0 .67-.22 2.2.82A7.7 7.7 0 0 1 8 3.71c.68 0 1.36.09 2 .27 1.52-1.04 2.19-.82 2.19-.82.44 1.11.16 1.92.08 2.12.51.56.82 1.29.82 2.16 0 3.07-1.88 3.75-3.66 3.95.29.25.54.73.54 1.48v2.33c0 .22.14.47.55.39A8 8 0 0 0 8 0Z"/></svg></a>
+  </nav></header>
+  <main>
+    <section id="hero" aria-label="Maxnuca, A Última Ficha">
+      <div class="felt"></div><div class="bead"></div>
+      <div class="wrap abertura">
+        <div class="ident">
+          <div class="eyebrow">Sinuca arcade <i></i> Solo &amp; 1 × 1 local</div>
+          <h1>Maxnuca<span>A Última Ficha</span></h1>
+          <p>Na mesa do bar, a 7 congela, a 3 derrete o gelo e a 8 solta raios. E a próxima tacada pode acabar com a mesa inteira.</p>
+          <div class="buttons"><a class="cta" href="#lances"><span class="play"></span> Ver lances</a><a class="more" href="#roadmap">Ver roadmap <b>↓</b></a></div>
+        </div>
+        <div class="arte" aria-hidden="true">
+          <img class="onca" src="assets/onca.svg" alt="">
+          <svg viewBox="0 0 600 460" class="riscos">
+            <defs>
+              <path id="estrela" d="M0 -19 Q2 -2 13 0 Q2 2 0 19 Q-2 2 -13 0 Q-2 -2 0 -19"/>
+              <g id="brilho"><use href="#estrela"/><use href="#estrela" x="35" y="-37" transform="scale(.57)"/></g>
+            </defs>
+            <g stroke="#fbdd89" fill="none">
+              <path d="M35 415 512 30" stroke-width="3.5" stroke-dasharray=".5 13" stroke-linecap="round" opacity=".72"/>
+              <path d="M188 60 61 124 183 254 M536 365 554 313 394 258" stroke-width="2.2" stroke-dasharray="4 10" opacity=".65"/>
+            </g>
+            <g fill="#ffda74">
+              <use href="#brilho" x="332" y="82"/><use href="#brilho" x="520" y="253"/><use href="#estrela" x="78" y="231"/>
+              <use href="#estrela" x="253" y="374"/><use href="#estrela" x="441" y="47" transform="translate(180,20) scale(.6)"/>
+            </g>
+            <g fill="#ffd478" stroke="#6c361b" stroke-width="1">
+              <path d="M197 63 132 127 174 116 142 165 227 84 182 99Z"/>
+              <path d="M532 102 437 156 478 156 435 195 550 134 496 140Z"/>
+              <path d="M412 359 429 375 439 361 486 422 443 393 433 411Z"/>
+            </g>
+            <path d="M77 282 164 250 155 272 207 247 137 307 143 283Z" fill="#b3ebd4"/>
+          </svg>
+          <img class="ball b67" src="assets/bola-67.png" alt="">
+          <img class="ball b8" src="assets/bola-8.png" alt="">
+          <img class="ball b3" src="assets/bola-3.png" alt="">
+          <svg viewBox="0 0 600 460" class="taco">
+            <defs>
+              <linearGradient id="marfim" x2="0" y2="1"><stop stop-color="#985524"/><stop offset=".28" stop-color="#ffdf93"/><stop offset=".4" stop-color="#ffe5af"/><stop offset=".74" stop-color="#db954c"/><stop offset="1" stop-color="#63301b"/></linearGradient>
+              <linearGradient id="couro" x2="0" y2="1"><stop stop-color="#210e16"/><stop offset=".33" stop-color="#935034"/><stop offset=".7" stop-color="#572225"/><stop offset="1" stop-color="#180d10"/></linearGradient>
+            </defs>
+            <g transform="translate(210 308) rotate(141)">
+              <path d="M0 -7Q-6 0 0 7H9V-7" fill="#69becd" stroke="#342534" stroke-width="2"/><path d="M7 -8H34V8H7Z" fill="#ffeaca"/>
+              <path d="M34 -8 561 -19V19L34 8Z" fill="url(#marfim)"/>
+              <path d="M138 0 291 -13 561 -19V19L291 13Z" fill="url(#couro)"/>
+              <path d="M172 0 266 -4 290 0 266 4Z" fill="#f3c16b"/>
+              <path d="M303 -13V13 M318 -13V13 M392 -15V15" stroke="#edc379" stroke-width="5"/>
+              <path d="M35 -8V8 M48 -8V8" stroke="#472122" stroke-width="4"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+      <div class="bead lower"></div>
+    </section>
+    <section id="lances" class="wrap bloco">
+      <div class="eyebrow"><i></i> Capturas do jogo</div>
+      <h2>Três tacadas no bar</h2>
+      <div class="filme">
+        <div class="monitor">
+          <video controls playsinline muted preload="metadata" poster="assets/banho.jpg" src="clipes/banho-maria-02410.mp4" aria-label="Banho-maria, a 3 derrete o gelo e a bola desliza pela poça"></video>
+          <button type="button" id="reproduzir" hidden aria-label="Reproduzir lance"><span class="play"></span></button>
+        </div>
+        <div class="escolha" aria-label="Escolha um lance">
+          <a href="clipes/banho-maria-02410.mp4" aria-current="true"><img src="assets/bola-3.png" alt=""><span><strong>Banho-maria</strong>A 3 derrete o Iceberg. A próxima bola desliza mais sobre a água.</span></a>
+          <a href="clipes/arquivo-corrompido-0249.mp4"><img src="assets/bola-28.png" alt=""><span><strong>Arquivo corrompido</strong>A 28 copia o impulso. A bola disparada estoura o gelo em pedaços de foto.</span></a>
+          <a href="clipes/colapso-02461.mp4"><img src="assets/bola-70.png" alt=""><span><strong>Colapso</strong>A mesa já rachou. Mais um toque da branca na Sigma e o bar vem abaixo.</span></a>
+        </div>
+      </div>
+    </section>
+    <section class="wrap sobre" aria-labelledby="autor">
+      <div><div class="eyebrow"><i></i> Por MaxAether</div><h2 id="autor">Por trás da mesa</h2></div>
+      <div><p>Comecei com a dúvida de toda partida de bar. A bola vai cair ou vai dormir na boca da caçapa? No Maxnuca, o ângulo, o giro e a velocidade decidem. O jogo calcula o movimento 240 vezes por segundo.</p>
+      <p>A partir daí, criei poderes que mudam a próxima decisão. Dá pra usar o gelo como tabela ou derreter tudo e deixar uma pista pro adversário. No modo Conforto, a câmera fica estável e os clarões saem de cena.</p>
+      <small>Godot 4.8 <i></i> Física 2D <i></i> Design de jogo <i></i> Animação</small></div>
+    </section>
+    <section id="roadmap" class="wrap bloco">
+      <div class="eyebrow"><i></i> Desenvolvimento</div>
+      <h2>Roadmap</h2>
+      <div class="lista">
+        <!-- MAPA -->
+        <details>
+          <summary><img src="assets/bola-7.png" alt=""><span>0.24.10</span><strong>Banho-maria</strong><em>Em teste</em></summary>
+          <p>Encaçapar a 7 pode congelar outra bola por até três tacadas. Dá pra usá-la como tabela. Se a 3 encostar, a casca derrete e o pano fica escorregadio até o fim da próxima tacada. Passe pela tabela com a 3 primeiro pra abrir uma poça maior.</p>
+          <p>A água fica mesmo se você passar a vez. Vale a pena derreter o gelo agora se o rival puder usar a poça antes de você?</p>
+        </details>
+        <details open>
+          <summary><img src="assets/bola-3.png" alt=""><span>0.24.11</span><strong>Pavio curto</strong><em>Próximo protótipo</em></summary>
+          <p>A Gasolina vai desenhar uma trilha âmbar depois da primeira batida. A 3 acende o trecho que tocar. Quando a faísca alcança a Dinamite, a explosão empurra as bolas à frente, na direção em que a chama chegou.</p>
+          <p>O truque é escolher a ponta. Se você errar e entregar a mesa, o rival pode acender a trilha pelo outro lado e inverter o empurrão. A água do Banho-maria corta o caminho e pode apagar um pavio aceso.</p>
+          <p>No treino, quero testar uma explosão por tacada, o som da chama atravessando a mesa em estéreo e dois estalos que dão tempo de ver a direção do impacto.</p>
+        </details>
+        <details>
+          <summary><img src="assets/bola-8.png" alt=""><span>0.24.12</span><strong>Duplas do bar</strong><em>Planejada</em></summary>
+          <p>Em Conta de luz, a Ego usa um espelho pra desviar o raio da 8. “Bota na conta dele!” A 42 guarda a descarga nas lentes e solta tudo na primeira tabela. Um estalo dos óculos marca o rebote.</p>
+          <p>Em 300 mesas simuladas entre bots na 0.24.8, a 69 fez 32 pilhas. Nenhuma terminou com um pouso especial. Quero testar uma pista no pano. Quando houver chance de combo, o fecho da 69 se abre e a parceira olha pra cima. A mira continua livre.</p>
+        </details>
+        <details>
+          <summary><img src="assets/bola-67.png" alt=""><span>0.25</span><strong>Outra noite</strong><em>Planejada</em></summary>
+          <p>A ideia é deixar duas noites seguidas com caras diferentes. As tampinhas devem mudar o tipo de tacada que vale a pena buscar. Depois da partida, quero dar a opção de recriar o melhor lance no treino, com liberdade pra tentar outra saída.</p>
+        </details>
+        <details>
+          <summary><img src="assets/bola-42.png" alt=""><span>0.30</span><strong>Demo</strong><em>Meta</em></summary>
+          <p>Uma noite completa pra quem acabou de chegar. O teste começa na instalação em Linux e Windows e termina ao retomar uma partida salva. Também quero conferir se os combos ficam claros no modo Conforto e medir a meta de 60 FPS nas cenas mais carregadas.</p>
+        </details>
+        <!-- /MAPA -->
+      </div>
+      <p class="obs">As próximas versões são planos de teste. As regras podem mudar a cada partida com os convidados.</p>
+    </section>
+    <section id="jogar">
+      <div class="wrap final">
+        <img src="assets/bola-42.png" alt="">
+        <div><h2>Nome na lista?</h2><p>O teste de Linux e Windows é por convite. Entre no GitHub com a conta convidada e baixe o ZIP do seu sistema. Sem acesso, o GitHub mostra uma página 404.</p></div>
+        <a class="cta" href="https://github.com/MaxAether/maxnuca-playtest/releases/latest">Área de testes <b>↗</b></a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><a href="https://github.com/MaxAether">© MaxAether</a><a href="https://github.com/MaxAether/maxnuca">Projeto no GitHub ↗</a></footer>
+</body>
+</html>

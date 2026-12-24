@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="432" viewBox="0 0 256 216">
+  <!-- Uma matriz de serigrafia, com os dois lados no mesmo eixo. -->
+  <defs>
+    <g id="half" fill="#fff">
+      <path d="M128 11 C99 10 76 15 55 31 Q35 8 17 21 Q1 36 25 74 L14 105 L24 101 L16 130 L42 151 L34 152 Q61 170 74 180 L87 195 L91 188 Q102 205 128 207 L128 198 Q106 198 93 178 L89 184 Q79 167 54 151 L63 151 L29 126 L38 89 L28 93 L36 72 Q16 44 26 30 Q37 21 54 42 Q81 17 128 19 Z"/>
+      <path d="M48 48 Q36 31 30 37 Q26 44 40 65 Z"/>
+      <path d="M120 28 L112 52 L107 43 L93 40 L108 32 Z M88 35 L72 49 L82 49 L95 40 Z M58 51 L49 65 L64 60 L67 53 Z M100 54 L106 64 L96 63 L89 55 Z"/>
+      <path d="M37 110 L47 93 L58 97 L53 107 Z M45 118 L53 112 L63 117 L58 126 Z M60 136 L66 125 L71 128 L70 141 Z"/>
+      <path fill-rule="evenodd" d="M48 74 C68 67 80 72 100 82 L116 72 L111 95 L116 110 L105 106 L100 98 Q80 106 66 89 L60 80 Z M69 80 Q76 92 85 92 L82 84 Z M91 86 L90 93 L101 91 Z"/>
+      <path d="M101 70 Q83 57 69 64 Q85 66 101 77 Z M67 100 L88 107 L76 116 Z"/>
+      <path d="M89 114 Q76 128 82 140 Q88 152 105 149 L125 139 L128 147 Q93 172 76 145 Q67 129 89 114 Z"/>
+      <path d="M93 156 L105 155 L102 176 Q95 169 93 156 Z M108 179 L128 187 L128 178 L115 175 Z"/>
+      <circle cx="93" cy="126" r="3.2"/><circle cx="100" cy="134" r="3"/><circle cx="89" cy="136" r="2.2"/>
+    </g>
+  </defs>
+  <use xlink:href="#half"/><use xlink:href="#half" transform="translate(256 0) scale(-1 1)"/>
+  <path fill="white" d="M128 38 L134 60 L128 78 L122 60 Z M104 116 Q128 109 152 116 L144 127 L133 133 L131 148 H125 L123 133 L112 127 Z"/>
+</svg>
